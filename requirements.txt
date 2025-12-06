@@ -1,0 +1,2 @@
+# Production dependencies
+# (empty for this simple project)
